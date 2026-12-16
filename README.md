@@ -1,48 +1,47 @@
 # KhaiBuilds
 
-**Independent Developer | Practical Web Tools, QA & Reliable Delivery**
+**Independent Developer | Web Fixes, Practical Tools & QA**
 
-I'm an independent developer based in Vietnam. I build practical software, solve clearly scoped technical problems, and make the results easier to verify through testing and documentation.
+I help with clearly scoped web problems, small browser-based tools, and maintainable static websites. I focus on practical solutions, verifiable changes, and clear technical handoffs.
 
-## Current Service Areas
+[Portfolio](https://khaibuilds.com/) · [Email](mailto:hi@khaibuilds.com) · [GitHub](https://github.com/khaibuilds)
 
-- Diagnose and fix specific **HTML, CSS, and JavaScript** issues.
-- Build small **browser-based utilities** with clear inputs and outputs.
-- Maintain **static websites**, including links, content, and responsive layouts.
-- Document changes, run applicable checks, and provide a reproducible handoff.
+## How I can help
 
-I also learn through real issues and open-source work in **QA, automation, data, and cloud software**. These are areas of exploration, not a claim of expertise in every technology.
+| Service | Typical deliverable |
+| --- | --- |
+| HTML, CSS & JavaScript fixes | Focused patch for a reproducible issue, with verification notes |
+| Static website maintenance | Responsive layout, content, links or navigation improvements |
+| Small web utilities | Browser-based tool with defined inputs, outputs and usage instructions |
+| Web QA & documentation | Reproduction steps, applicable checks, findings and handoff notes |
 
-## Selected, Verifiable Work
+I consider small, well-defined tasks first. Scope, budget, timing and access are agreed before work begins.
 
-These are **self-developed projects**, not paid client commissions.
+## Selected work
 
-| Project | Evidence | Source |
+These are self-developed projects, not paid client commissions.
+
+| Project | What it demonstrates | Evidence |
 | --- | --- | --- |
-| [KhaiBuilds Website](https://khaibuilds.com/) | Bilingual Astro/TypeScript site, source and documented CI checks | [Public repository](https://github.com/khaibuilds/khaibuilds-web) |
-| [9×9 Tools](https://tools.9x9.vn/) | Practical browser utilities | Private |
-| [9×9 LINK](https://link.9x9.vn/) | Shareable link pages | Private |
+| KhaiBuilds Website | Bilingual Astro/TypeScript portfolio, structured source and documented build/QA process | [Live site](https://khaibuilds.com/) · [Source](https://github.com/khaibuilds/khaibuilds-web) · [Case study](https://github.com/khaibuilds/khaibuilds-web/blob/main/docs/khaibuilds-web-case-study.md) |
+| 9×9 Tools | Practical browser utilities | [Public demo](https://tools.9x9.vn/) |
+| 9×9 LINK | Shareable link pages | [Public demo](https://link.9x9.vn/) |
 
-A product demo does **not** by itself prove code quality, security, or test coverage. Only intentionally public source is linked.
+Only intentionally public source is linked. A demo or configured check is not proof of complete security, accessibility, uptime or test coverage.
 
-## Tools & Working Method
+## Technical focus
 
-**Visible in public source:** Astro, TypeScript, HTML, CSS, GitHub Actions, and static-site checks.  
-**Also used:** JavaScript, Git/GitHub, and Cloudflare deployment workflows.
+**Publicly documented:** Astro, TypeScript, HTML, CSS, GitHub Actions and static-site QA.  
+**Also used:** JavaScript, Git/GitHub and Cloudflare deployment workflows.
 
-My approach combines **AI-assisted implementation with human review**, explicit acceptance criteria, and accountability for the result.
+I use AI-assisted development with human review and accountability for the result. I agree on scope, make focused changes, run applicable checks, document limitations, and request approval before merging or releasing.
 
-1. Agree on the problem, constraints, and testable outcome.
-2. Make focused changes on a separate branch.
-3. Verify what can be tested and document what remains unverified.
-4. Request approval before merging or releasing.
+## Working through GitHub
 
-## Open Source
+I am interested in reproducible bug fixes, small feature tasks, documentation and QA work, as well as open-source contributions where I can add value.
 
-I evaluate real issues and contribute when a fix can be reproduced and tested. An open PR is **not** the same as a maintainer-accepted contribution. I only present accepted work as accepted.
+For a paid task, please use the contact method above or the hiring channel specified by your project. A GitHub issue or pull request alone does not establish a paid engagement. I respect contribution guidelines, licensing and maintainers' decisions. Submitted contributions are not described as accepted until maintainers accept them.
 
-## Contact
+For an inquiry, please share a relevant public issue/repository URL if available, the expected outcome, reproduction details, constraints and your preferred timeline. Do not post credentials or confidential data in public issues.
 
-**[Portfolio](https://khaibuilds.com/) · [Email](mailto:hi@khaibuilds.com) · [GitHub](https://github.com/khaibuilds)**
-
-For freelance inquiries, please share the problem, expected result, relevant URL (if shareable), and constraints.
+Based in Vietnam (UTC+7).
